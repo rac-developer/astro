@@ -10,11 +10,12 @@ export default function Button({
 }) {
   
   const variants = {
-    primary: "btn btn-primary",     // Estilo estándar + color oscuro
-    secondary: "btn btn-secondary", // Estilo estándar + color gris
-    ghost: "btn btn-ghost",         // Estilo estándar + borde (Editar)
-    danger: "btn btn-danger",       // Estilo estándar + borde (Eliminar)
-    dashed: "add-button"            
+    primary: "btn btn-primary",
+    secondary: "btn btn-secondary",
+    ghost: "btn btn-ghost",
+    danger: "btn btn-danger",
+    dashed: "add-button",
+    minimal: "btn-minimal" 
   };
 
   const variantClass = variants[variant] || variants.primary;
@@ -23,7 +24,6 @@ export default function Button({
     <button 
       type={type}
       onClick={onClick} 
-      // Si es "dashed", usa .add-button. Si es otro, usa .btn + .btn-variant
       className={`${variantClass} ${className}`}
       title={title}
     >

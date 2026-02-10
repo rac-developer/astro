@@ -8,7 +8,7 @@
     "email": "racdeveloper.contact@gmail.com",
     "phone": "",
     "url": "https://racdev-portfolio.vercel.app/",
-    "summary": "Soy un Estudiante de Ingeniería en Sistemas con más de 3 años de experiencia en desarrollo full-stack. Me especializo en la creación de interfaces de usuario modernas con Next.js y Astro, y tengo experiencia en el desarrollo back-end utilizando Python y Node.js (Nest.js con Prisma), lo que me permite trabajar en el ciclo de vida completo del software. Además, he creado agentes de IA con Python y participé en la migración de una herramienta de firmas digitales de Java a Python para sistemas Windows y Linux.",
+    "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
     "summary_us":"",
     "location": {
       "address": "Me encuentro en",
@@ -18,28 +18,14 @@
       "region": "Venezuela"
     },
     "profiles": [
-    
-      {
-        "network": "LinkedIn",
-        "username": "racdeveloper",
-        "url": "https://linkedin.com/in/racdeveloper"
-      },
-      {
-        "network": "YouTube",
-        "username": "racdeveloper",
-        "url": "https://youtube.com/@racdeveloper"
-      },
-      {
-        "network": "GitHub", 
-        "username": "rac-developer",
-        "url": "https://github.com/rac-developer"
-      }
+      "https://linkedin.com/in/racdeveloper",
+      "+58141234567"
     ]
   },
   "work": [
     {
-      "name": "Co-fundador | Starty",
-      "position": "Desarrollador Full Stack",
+      "name": "Google",
+      "position": "ceo",
       "skills": [
         "Next.js",
         "Python",
@@ -51,30 +37,10 @@
       "startDate": "2024-04-01",
       "endDate": null,
       "description": "",
-      "summary": "Desarrollo de un dashboard y chatbot de IA usando Next.js",
+      "summary": "Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.",
       "highlights": [
         ""
-      ]},
-      {
-      "name": "Fundación Instituto de Ingeniería",
-      "position": "Desarrollador",
-      "skills": [
-        "Next.js",
-        "Node.js",
-        "Python",
-        "Java",
-        "PostgreSQL",
-        "Figma"
-      ],
-      "url": "https://www.fii.gob.ve/",
-      "startDate": "2022-10-01",
-      "endDate": "2024-03-01",
-      "description": "",
-      "summary": "Diseño y creación de bases de datos.",
-      "highlights": [
-        ""
-      ]
-    }
+      ]}
   ],
     "volunteer": [{
       "organization": "Organization",
@@ -125,31 +91,7 @@
       {
       "level": "Experto",
       "keywords": [
-        "Python",
-        "JavaScript",
-        "TypeScript",
-        "React.js",
-        "Next.js",
-        "Astro",
-        "Redux",
-        "Tailwind CSS",
-        "Sass",
-        "GSAP",
-        "Docker",
-        "Figma"
-      ]
-    },
-    {
-      "level": "Intermedio",
-      "keywords": [
-        "Node.js",
-        "PostgreSQL"
-      ]
-    },
-    {
-      "level": "Basico",
-      "keywords": [
-        "Java"
+        "Python"
       ]
     }
   ],
