@@ -1,0 +1,64 @@
+---
+ import Section from "@/components/Section.astro"
+ import { skills } from "@/database/data.json"
+---
+
+<Section title="Habilidades">
+  <ul class="skills-list">
+    {
+      skills
+        .flatMap(({ level, keywords }) =>
+          keywords.map((keyword) => ({ keyword, level }))
+        )
+        .map(({ keyword, level }) => (
+          <li class={`skill ${level.toLowerCase()}`}>{keyword}</li>
+        ))
+    }
+  </ul>
+</Section>
+
+<style>
+
+    h4 {
+        margin: 6px 0 8px 0;
+        font-weight: 390;
+        color: #333;
+        line-height: 1.2;
+        font-size: 0.85rem;
+    }
+
+    .skills-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        padding: 0;
+        margin: 0;
+        list-style-type: none;
+    }
+
+    .skill {
+        border-radius: 6px;
+        background-color: #dfdfdf;
+        color: #444;
+        font-size: 0.8rem;
+        font-weight: 500;
+        padding: 0.2rem 0.4rem;
+        line-height: 1.5;
+    }
+
+    .skill.experto {
+        background-color: #4d4d4d; 
+        color: #fff;
+    }
+
+    .skill.intermedio {
+        background-color: #777777; 
+        color: #fff;
+    }
+
+    .skill.basico {
+        background-color: #cccccc;
+        
+        color: #272727;
+    }
+</style>

@@ -1,0 +1,299 @@
+{
+  "basics": {
+    "name": "Rodolfo Alejandro Castro",
+    "layout": "Desarrollador Full Stack enfocado en Front-end",
+    "label": "Estudiante de ingeniería enfocado en el desarrollo de productos de alta calidad.",
+    "label_us": "I'm a systems engineering student focused on developing high-quality products.",
+    "image": "/img/profile.webp",
+    "email": "racdeveloper.contact@gmail.com",
+    "phone": "",
+    "url": "https://racdev-portfolio.vercel.app/",
+    "summary": "Soy un Estudiante de Ingeniería en Sistemas con más de 3 años de experiencia en desarrollo full-stack. Me especializo en la creación de interfaces de usuario modernas con Next.js y Astro, y tengo experiencia en el desarrollo back-end utilizando Python y Node.js (Nest.js con Prisma), lo que me permite trabajar en el ciclo de vida completo del software. Además, he creado agentes de IA con Python y participé en la migración de una herramienta de firmas digitales de Java a Python para sistemas Windows y Linux.",
+    "summary_us":"",
+    "location": {
+      "address": "Me encuentro en",
+      "postalCode": "",
+      "city": "Caracas",
+      "countryCode": "Ven",
+      "region": "Venezuela"
+    },
+    "profiles": [
+    
+      {
+        "network": "LinkedIn",
+        "username": "racdeveloper",
+        "url": "https://linkedin.com/in/racdeveloper"
+      },
+      {
+        "network": "YouTube",
+        "username": "racdeveloper",
+        "url": "https://youtube.com/@racdeveloper"
+      },
+      {
+        "network": "GitHub", 
+        "username": "rac-developer",
+        "url": "https://github.com/rac-developer"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Co-fundador | Starty",
+      "position": "Desarrollador Full Stack",
+      "skills": [
+        "Next.js",
+        "Python",
+        "IA",
+        "Docker",
+        "Remote"
+      ],
+      "url": "",
+      "startDate": "2024-04-01",
+      "endDate": null,
+      "description": "",
+      "summary": [
+        "Desarrollo de un dashboard y chatbot de IA usando Next.js",
+        "Contenerización de la aplicación con Docker.",
+        "Desarrollo de landing's pages usando Vite/React.js.",
+        "Optimizar procesos y estructuras de datos para mejorar eficiencia y rendimiento.",
+        "Servicios en Python (APIs y microservicios) y Django.",
+        "Adaptación de script de Python para crear un API RESTful con Flask para la integración de modelos de IA."
+      ],
+      "highlights": [
+        ""
+      ]},
+      {
+      "name": "Fundación Instituto de Ingeniería",
+      "position": "Desarrollador",
+      "skills": [
+        "Next.js",
+        "Node.js",
+        "Python",
+        "Java",
+        "PostgreSQL",
+        "Figma"
+      ],
+      "url": "https://www.fii.gob.ve/",
+      "startDate": "2022-10-01",
+      "endDate": "2024-03-01",
+      "description": "",
+      "summary": [
+        "Diseño y creación de bases de datos.",
+        "Desarrollo front-end de sistemas en Next.js.",
+        "Mantenimiento de código existente en Java.",
+        "Creación de prototipos y diseño de interfaces de usuario en Figma.",
+        "Soporte y mantenimiento de microservicios desarrollados en Node(Nest.js con Prisma).",
+        "Migración de una herramienta de firmas digitales de Java a Python para sistemas Windows y Linux."
+      ],
+      "highlights": [
+        ""
+      ]
+    }
+  ],
+    "volunteer": [{
+      "organization": "Organization",
+      "position": "Volunteer",
+      "url": "https://organization.com/",
+      "startDate": "2012-01-01",
+      "endDate": "2013-01-01",
+      "summary": "Description…",
+      "highlights": [
+        "Awarded 'Volunteer of the Month'"
+      ]
+    }],
+    "education": [
+      {
+      "institution": "Universidad Santa Maria",
+      "url": "https://institution.com/",
+      "area": "Ingeniería en Sistemas",
+      "studyType": "Bachelor",
+      "startDate": "2023-10-01",
+      "endDate": null,
+      "score": "4.0",
+      "courses": [
+        "DB1101 - Basic SQL"
+      ]}
+    ],
+
+    "awards": [{
+      "title": "Award",
+      "date": "2014-11-01",
+      "awarder": "Company",
+      "summary": "There is no spoon."
+    }],
+    "certificates": [{
+      "name": "Certificate",
+      "date": "2021-11-07",
+      "issuer": "Company",
+      "url": "https://certificate.com"
+    }],
+    "publications": [{
+      "name": "Publication",
+      "publisher": "Company",
+      "releaseDate": "2014-10-01",
+      "url": "https://publication.com",
+      "summary": "Description…"
+    }],
+
+    "skills": [
+      {
+      "level": "Experto",
+      "keywords": [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "React.js",
+        "Next.js",
+        "Astro",
+        "Redux",
+        "Tailwind CSS",
+        "Sass",
+        "GSAP",
+        "Docker",
+        "Figma"
+      ]
+    },
+    {
+      "level": "Intermedio",
+      "keywords": [
+        "Node.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "level": "Basico",
+      "keywords": [
+        "Java"
+      ]
+    }
+  ],
+    
+    "languages": [{
+      "language": "English",
+      "fluency": "Native speaker"
+    }],
+    "interests": [{
+      "name": "Wildlife",
+      "keywords": [
+        "Ferrets",
+        "Unicorns"
+      ]
+    }],
+    "references": [{
+      "name": "Jane Doe",
+      "reference": "Reference…"
+    }],
+    "projects": [
+      {
+        "name": "Portfolio",
+        "github": "https://github.com/rac-developer/racdev-portfolio",
+        "isActive": true,
+        "description": "Desarrollado con Next.js, TypeScript, GSAP y Tailwind CSS.",
+        "skills": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "GSAP"
+        ],
+        "url": "https://racdev-portfolio.vercel.app/",
+        "image": ""
+      },
+      {
+        "name": "Disney Plus Front",
+        "github": "https://github.com/rac-developer/react-js/tree/main/projects/07-disney-clone",
+        "isActive": true,
+        "description": "Desarrollo del frontend de Disney Plus con React, TypeScript y Tailwind CSS, manejando peticiones asíncronas a una API REST para la visualización de contenido.",
+        "skills": [
+          "React.js",
+          "TypeScript",
+          "Tailwind CSS"
+        ],
+        "url": "https://disney-front-react.vercel.app/",
+        "image": ""
+      },
+      {
+        "name": "Tic tac toe",
+        "github": "https://github.com/rac-developer/react-js/tree/main/projects/01-tic-tac-toe",
+        "isActive": true,
+        "description": "Implementación de juego de tres en raya con historial de jugadas y lógica de ganador.",
+        "skills": [
+          "React.js"
+        ],
+        "url": "https://rac-tic-tac-toe.netlify.app/",
+        "image": ""
+      },
+      {
+        "name": "X Card",
+        "github": "https://github.com/rac-developer/react-js/tree/main/projects/02-x-card",
+        "isActive": true,
+        "description": "Página web interactiva en React con funcionalidad de seguimiento de usuarios, basada en componentes reutilizables.",
+        "skills": [
+          "React.js"
+        ],
+        "url": "https://rca-x-card.netlify.app/",
+        "image": ""
+      },
+      {
+        "name": "Proyectos en Next.js",
+        "github": "https://github.com/rac-developer/next-js",
+        "isActive": false,
+        "description": "Colección de proyectos y componentes desarrollados con Next.js, TypeScript, Tailwind CSS, entre otras tecnologías.",
+        "skills": [
+          "Next.js",
+          "TypeScript",
+          "Tailwind CSS",
+          "Redux"
+        ],
+        "url": "https://github.com/rac-developer/next-js",
+        "image": ""
+      },
+      {
+        "name": "Proyectos en React.js",
+        "github": "https://github.com/rac-developer/react-js",
+        "isActive": false,
+        "description": "Colección de proyectos y componentes en React.js, enfocados en funcionalidades individuales.",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "Tailwind CSS",
+          "GSAP"
+        ],
+        "url": "https://github.com/rac-developer/react-js",
+        "image": ""
+      },
+      {
+        "name": "Proyectos en Nest.js",
+        "github": "https://github.com/rac-developer/nest-js",
+        "isActive": false,
+        "description": "Colección de proyectos backend desarrollados con Nest.js, entre otras tecnologías.",
+        "skills": [
+          "Nest.js",
+          "Prisma"
+        ],
+        "url": "https://github.com/rac-developer/nest-js",
+        "image": ""
+      },
+      {
+        "name": "Proyectos en Python",
+        "github": "https://github.com/rac-developer/python",
+        "isActive": false,
+        "description": "Colección de proyectos y scripts desarrollados en Python.",
+        "skills": [
+          "Python"
+        ],
+        "url": "https://github.com/rac-developer/python",
+        "image": ""
+      },
+      {
+        "name": "Proyectos en Java",
+        "github": "https://github.com/rac-developer/java",
+        "isActive": false,
+        "description": "Colección de proyectos y aplicaciones desarrollados en Java.",
+        "skills": [
+          "Java"
+        ],
+        "url": "https://github.com/rac-developer/java",
+        "image": ""
+      }
+    ]
+  }

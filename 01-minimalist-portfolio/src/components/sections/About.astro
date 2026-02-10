@@ -1,0 +1,9 @@
+---
+ import Section from "@/components/Section.astro"
+ import { basics } from "@/database/data.json"
+
+ const {summary} = basics
+---
+<Section title="Sobre mi" class="no-print">
+    <p>{summary}</p>
+</Section>
