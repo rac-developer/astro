@@ -1,0 +1,263 @@
+ul.list-none { padding: 0; margin: 0; list-style: none; }
+li.mb-6 { margin-bottom: 25px; }
+
+header.card-header {
+  display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px;
+}
+
+.header-left { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+.header-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; min-width: 120px; }
+
+.text-title { margin: 0; color: #111; font-weight: 500; font-size: 1.1rem; line-height: 1.2; }
+.text-subtitle { margin: 0; color: #222; font-weight: 400; font-size: 0.95rem; line-height: 1.2; }
+.text-time { color: #555; font-size: 0.9rem; font-family: monospace; white-space: nowrap; }
+.text-body { margin: 0; line-height: 1.5; color: #666; font-size: 0.9rem; white-space: pre-wrap; text-align: justify; }
+
+.btn-group { display: flex; gap: 5px; opacity: 0; transition: opacity 0.2s; }
+.card-item:hover .btn-group { opacity: 1; }
+
+.badges-list { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+
+.modal-overlay {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5); backdrop-filter: blur(2px);
+  display: flex; justify-content: center; align-items: center; z-index: 1000;
+}
+.modal-content {
+  background: white; padding: 25px; border-radius: 12px;
+  width: 90%; max-width: 500px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  display: flex; flex-direction: column; gap: 15px;
+}
+.modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.modal-header h3 { margin: 0; font-size: 1.2rem; }
+
+.form-col { display: flex; flex-direction: column; gap: 12px; }
+.form-row { display: flex; gap: 15px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+.form-group label { font-size: 0.85rem; font-weight: 600; color: #333; }
+.form-input, .form-textarea {
+  padding: 10px; border: 1px solid #ddd; border-radius: 6px; font-family: inherit; font-size: 0.9rem;
+}
+
+.skill-input-row { display: flex; gap: 8px; }
+.skill-input-row input { flex: 1; }
+
+.modal-actions { display: flex; justify-content: flex-end; gap: 10px; margin-top: 10px; }
+
+/* IMPRESIÓN */
+@media print {
+  .no-print { display: none !important; }
+  .card-item { break-inside: avoid; }
+  .badge { border: 1px solid #ddd; background: #fff !important; }
+  .header-right { align-items: flex-end; }
+}
+
+@media (max-width: 600px) {
+  header.card-header { flex-direction: column; }
+  .header-right { flex-direction: row; justify-content: space-between; width: 100%; margin-top: 5px; }
+  .form-row { flex-direction: column; gap: 10px; }
+  .btn-group { opacity: 1; }
+}
+
+/* Agrega esto a tu styles.css existente */
+
+/* ABOUT SECTION */
+.about-container { position: relative; }
+.about-text { color: #555; line-height: 1.5; margin: 0; white-space: pre-wrap; }
+.edit-btn-floating {
+  position: absolute; top: -5px; right: 0; opacity: 0; transition: opacity 0.2s;
+}
+.about-container:hover .edit-btn-floating { opacity: 1; }
+
+/* SKILLS SECTION */
+.skills-wrapper { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.add-button {
+    width: 100%; padding: 12px; margin-top: 15px;
+    border: 2px dashed #ddd; background: transparent; color: #888;
+    cursor: pointer; border-radius: 8px; transition: 0.2s;
+  }
+.add-button:hover { background: #fafafa; border-color: #bbb; color: #333; }
+
+.skills {
+  display: inline-flex;
+  gap: 8px;
+  padding: 0;
+  margin: 0 0 8px 0;
+  flex-wrap: wrap;
+  font-size: 0.75rem;
+  align-items: center;
+}
+
+.skills span, 
+.skill-badge {
+  border-radius: 6px;
+  background-color: #dfdfdf;
+  color: #444;
+  font-size: 0.70rem;
+  font-weight: 500;
+  padding: 0.2rem 0.4rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Botón de borrar dentro del skill */
+.skill-remove-btn {
+  background: transparent;
+  border: none;
+  color: #666;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0 2px;
+  font-size: 14px;
+  line-height: 0.7rem;
+}
+.skill-remove-btn:hover {
+  color: #ff0000;
+}
+
+/* --- ESTILOS DE IMPRESIÓN --- */
+@media print {
+  /* Ocultar botones generales */
+  .no-print, .btn-group, .add-button, .btn-floating { 
+    display: none !important; 
+  }
+  
+  /* Ocultar específicamente la "x" de los skills */
+  .skill-remove-btn {
+    display: none !important;
+  }
+
+  /* Ajustes para que se vea limpio en papel */
+  .experience-item { break-inside: avoid; }
+  .header-right { align-items: flex-end; }
+  
+  /* Forzar fondo blanco en skills al imprimir para ahorrar tinta o mejorar contraste */
+  .skills span, .skill-badge {
+    border: 1px solid #ccc;
+    background-color: #fff !important; 
+    color: #000;
+  }
+}
+
+/* src/components/react/styles.css */
+
+/* --- ESTILOS BASE DE BOTONES (Para Guardar, Cancelar, Editar) --- */
+.btn {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+/* Primary (Guardar / Aceptar) - Oscuro */
+.btn-primary {
+  background-color: #111;
+  color: white;
+}
+.btn-primary:hover {
+  background-color: #333;
+}
+
+/* Secondary (Cancelar) - Gris claro */
+.btn-secondary {
+  background-color: #f3f4f6;
+  color: #1f2937;
+  border-color: #e5e7eb;
+}
+.btn-secondary:hover {
+  background-color: #e5e7eb;
+}
+
+/* Ghost (Editar) - Fondo blanco con borde */
+.btn-ghost {
+  background-color: white;
+  color: #374151;
+  border-color: #d1d5db;
+  padding: 4px 8px; /* Un poco más pequeño */
+}
+.btn-ghost:hover {
+  background-color: #eff6ff;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+}
+
+/* Danger (Eliminar) - Fondo blanco con borde, hover rojo */
+.btn-danger {
+  background-color: white;
+  color: #374151;
+  border-color: #d1d5db;
+  padding: 4px 8px;
+}
+.btn-danger:hover {
+  background-color: #fef2f2;
+  border-color: #fca5a5;
+  color: #dc2626;
+}
+
+/* --- TU ESTILO PERSONALIZADO PARA EL BOTÓN AGREGAR --- */
+/* Este bloque es exactamente el código que pasaste */
+.add-button {
+  width: 100%; 
+  padding: 12px; 
+  margin-top: 15px;
+  border: 2px dashed #ddd; 
+  background: transparent; 
+  color: #888;
+  cursor: pointer; 
+  border-radius: 8px; 
+  transition: 0.2s;
+  /* Aseguramos que se comporte como bloque para el ancho */
+  display: block; 
+  text-align: center;
+}
+
+.add-button:hover { 
+  background: #fafafa; 
+  border-color: #bbb; 
+  color: #333; 
+}
+
+/* Ocultar botones al imprimir */
+@media print {
+  .btn, .add-button { display: none !important; }
+  .btn-skill-add { display: none !important; }
+}
+
+.btn-skill-add {
+  background: transparent;
+  border: 1px dashed #aaa;
+  color: #666;
+  border-radius: 6px;
+  cursor: pointer;
+  
+  /* Hacemos que sea un cuadradito o rectángulo pequeño alineado */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  
+  height: 22px;       /* Altura similar a los badges */
+  width: 22px;        /* Ancho fijo para que sea cuadrado */
+  padding: 0;
+  font-size: 1rem;
+  line-height: 1;
+  transition: all 0.2s;
+  opacity: 0.6;
+}
+
+.btn-skill-add:hover {
+  opacity: 1;
+  border-color: #333;
+  color: #000;
+  background-color: #f0f0f0;
+}

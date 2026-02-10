@@ -1,9 +1,7 @@
 ---
- import Section from "@/components/Section.astro"
- import { basics } from "@/database/data.json"
-
- const {summary} = basics
+import Section from "@/components/Section.astro"
+import AboutReact from "@/components/react/features/About.jsx"
 ---
-<Section title="Sobre mi" class="no-print">
-    <p>{summary}</p>
+<Section title="Sobre mí">
+  <AboutReact client:visible />
 </Section>

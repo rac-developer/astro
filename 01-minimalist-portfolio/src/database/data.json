@@ -51,14 +51,7 @@
       "startDate": "2024-04-01",
       "endDate": null,
       "description": "",
-      "summary": [
-        "Desarrollo de un dashboard y chatbot de IA usando Next.js",
-        "Contenerización de la aplicación con Docker.",
-        "Desarrollo de landing's pages usando Vite/React.js.",
-        "Optimizar procesos y estructuras de datos para mejorar eficiencia y rendimiento.",
-        "Servicios en Python (APIs y microservicios) y Django.",
-        "Adaptación de script de Python para crear un API RESTful con Flask para la integración de modelos de IA."
-      ],
+      "summary": "Desarrollo de un dashboard y chatbot de IA usando Next.js",
       "highlights": [
         ""
       ]},
@@ -77,14 +70,7 @@
       "startDate": "2022-10-01",
       "endDate": "2024-03-01",
       "description": "",
-      "summary": [
-        "Diseño y creación de bases de datos.",
-        "Desarrollo front-end de sistemas en Next.js.",
-        "Mantenimiento de código existente en Java.",
-        "Creación de prototipos y diseño de interfaces de usuario en Figma.",
-        "Soporte y mantenimiento de microservicios desarrollados en Node(Nest.js con Prisma).",
-        "Migración de una herramienta de firmas digitales de Java a Python para sistemas Windows y Linux."
-      ],
+      "summary": "Diseño y creación de bases de datos.",
       "highlights": [
         ""
       ]
